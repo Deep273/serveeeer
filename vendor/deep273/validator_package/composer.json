@@ -1,0 +1,21 @@
+{
+    "name": "deep273/validator_package",
+    "description": "Простой PHP валидатор телефонных номеров",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "PhoneValidator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Deep273",
+            "email": "soul42460@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^7.4 | ^8.0"
+    }
+}
